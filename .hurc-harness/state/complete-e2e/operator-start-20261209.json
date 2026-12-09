@@ -1,0 +1,12 @@
+{
+  "schema": "hurc-complete-e2e-operator-start/v1",
+  "started_at": "2026-12-09T09:14:00Z",
+  "operator": "grok-complete-e2e-nightly",
+  "profile": "importing_profile",
+  "action": "start",
+  "allow_unproven": false,
+  "push": false,
+  "active_run_json": false,
+  "certificate_json_present": false,
+  "note": "Nightly fleet start via GitHub. No active run. Engine not executed on this host. CERTIFIED not claimed."
+}
