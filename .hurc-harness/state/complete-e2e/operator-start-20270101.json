@@ -1,0 +1,6 @@
+{
+  "schema": "hurc-complete-e2e-start/v1",
+  "date": "2027-01-01",
+  "action": "start",
+  "notes": "Nightly operator start /complete-e2e (Grok profile) \u2014 no active run; machine engine not local"
+}
